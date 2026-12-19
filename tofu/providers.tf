@@ -8,7 +8,7 @@ terraform {
     }
     proxmox = {
       source  = "bpg/proxmox"
-      version = "~> 0.126"
+      version = "~> 0.127"
     }
     sops = {
       source  = "carlpett/sops"
